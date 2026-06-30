@@ -1,0 +1,1 @@
+import{s as e}from"./B1Wcmg4c.js";function u(r,t){return e("word/delete",t,r,"post")}function n(r){return e("public.word/query",null,r,"get")}function s(r,t){return e("public.word/getWordList",t,r,"post")}export{s as g,n as q,u as w};

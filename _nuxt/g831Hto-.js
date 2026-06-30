@@ -1,0 +1,1 @@
+import{a2 as a,o,c as t,a as n}from"./CnJhc-cn.js";const r={viewBox:"0 0 16 16",width:"1.2em",height:"1.2em"};function l(s,e){return o(),t("svg",r,[...e[0]||(e[0]=[n("path",{fill:"currentColor",d:"M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2"},null,-1)])])}const h=a({name:"fluent-add16-regular",render:l});export{h as _};
